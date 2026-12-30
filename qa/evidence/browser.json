@@ -1,0 +1,34 @@
+{
+  "shell_ms": 373.4,
+  "Single main search and no application shortcut": true,
+  "ten searches": true,
+  "author, clear, refresh, Back, Forward": true,
+  "six sidebar categories with no duplicate grid": true,
+  "filter, sorting and pagination": true,
+  "about, empty list, topic links, editor picks, authors, external link destinations": true,
+  "no results, symbols, cancellation, malformed response, outage and retry": true,
+  "guest bookmarks survive reload and removal": true,
+  "account creation, code warning, copy, sign in, usage, sign out, library retry": true,
+  "missing key feedback": true,
+  "reader_open_ms": 62.4,
+  "AI UI only, nine sections, six summary fields, prompts, histories, retry, isolation": true,
+  "duplicate suppression, drafts, confirmation, edit, clear, export, removal": true,
+  "cross-tab logout, recovery, account persistence": true,
+  "console and network": {
+    "expected": [
+      [
+        "/api/research/search",
+        422
+      ],
+      [
+        "/api/ai/understand",
+        503
+      ],
+      [
+        "/api/ai/chat",
+        503
+      ]
+    ],
+    "unexpected": 0
+  }
+}

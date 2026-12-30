@@ -1,0 +1,146 @@
+[
+  {
+    "display": "1280x720",
+    "zoom": 0.8,
+    "width": 1600,
+    "issues": []
+  },
+  {
+    "display": "1280x720",
+    "zoom": 1,
+    "width": 1280,
+    "issues": []
+  },
+  {
+    "display": "1280x720",
+    "zoom": 1.25,
+    "width": 1024,
+    "issues": []
+  },
+  {
+    "display": "1280x720",
+    "zoom": 1.5,
+    "width": 853,
+    "issues": []
+  },
+  {
+    "display": "1366x768",
+    "zoom": 0.8,
+    "width": 1708,
+    "issues": []
+  },
+  {
+    "display": "1366x768",
+    "zoom": 1,
+    "width": 1366,
+    "issues": []
+  },
+  {
+    "display": "1366x768",
+    "zoom": 1.25,
+    "width": 1093,
+    "issues": []
+  },
+  {
+    "display": "1366x768",
+    "zoom": 1.5,
+    "width": 911,
+    "issues": []
+  },
+  {
+    "display": "1440x900",
+    "zoom": 0.8,
+    "width": 1800,
+    "issues": []
+  },
+  {
+    "display": "1440x900",
+    "zoom": 1,
+    "width": 1440,
+    "issues": []
+  },
+  {
+    "display": "1440x900",
+    "zoom": 1.25,
+    "width": 1152,
+    "issues": []
+  },
+  {
+    "display": "1440x900",
+    "zoom": 1.5,
+    "width": 960,
+    "issues": []
+  },
+  {
+    "display": "1536x864",
+    "zoom": 0.8,
+    "width": 1920,
+    "issues": []
+  },
+  {
+    "display": "1536x864",
+    "zoom": 1,
+    "width": 1536,
+    "issues": []
+  },
+  {
+    "display": "1536x864",
+    "zoom": 1.25,
+    "width": 1229,
+    "issues": []
+  },
+  {
+    "display": "1536x864",
+    "zoom": 1.5,
+    "width": 1024,
+    "issues": []
+  },
+  {
+    "display": "1920x1080",
+    "zoom": 0.8,
+    "width": 2400,
+    "issues": []
+  },
+  {
+    "display": "1920x1080",
+    "zoom": 1,
+    "width": 1920,
+    "issues": []
+  },
+  {
+    "display": "1920x1080",
+    "zoom": 1.25,
+    "width": 1536,
+    "issues": []
+  },
+  {
+    "display": "1920x1080",
+    "zoom": 1.5,
+    "width": 1280,
+    "issues": []
+  },
+  {
+    "display": "2560x1440",
+    "zoom": 0.8,
+    "width": 3200,
+    "issues": []
+  },
+  {
+    "display": "2560x1440",
+    "zoom": 1,
+    "width": 2560,
+    "issues": []
+  },
+  {
+    "display": "2560x1440",
+    "zoom": 1.25,
+    "width": 2048,
+    "issues": []
+  },
+  {
+    "display": "2560x1440",
+    "zoom": 1.5,
+    "width": 1707,
+    "issues": []
+  }
+]

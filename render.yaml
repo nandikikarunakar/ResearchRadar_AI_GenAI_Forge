@@ -1,0 +1,34 @@
+# Optional paid example. Review plans and region before applying.
+services:
+  - type: web
+    name: researchradar-ai
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    numInstances: 1
+    autoDeployTrigger: "off"
+    healthCheckPath: /api/ready
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: researchradar-db
+          property: connectionString
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: REGISTRATION_CODE
+        sync: false
+      - key: AI_DAILY_LIMIT
+        value: "30"
+      - key: AI_SITE_LIMIT
+        value: "300"
+databases:
+  - name: researchradar-db
+    region: singapore
+    plan: 0.1c-256mb
+    diskSizeGB: 1
+    postgresMajorVersion: "16"
+    ipAllowList: []

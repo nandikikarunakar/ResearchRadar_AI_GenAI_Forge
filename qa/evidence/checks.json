@@ -1,0 +1,109 @@
+{
+  "sqlite": [
+    "test_invite_and_hosted_ai_budget",
+    "test_isolation_and_conflicting_edits",
+    "test_recovery_revokes_all_devices_and_rotates",
+    "test_short_term_throttling",
+    "test_validation_headers_and_links",
+    "test_arxiv_error_and_retry",
+    "test_arxiv_parser",
+    "test_no_key",
+    "test_sdk_contract",
+    "test_validation",
+    "test_auth_and_input_validation",
+    "test_budget_does_not_charge_invalid_body",
+    "test_cached_calls_do_not_queue",
+    "test_copy_repeat_preserves_notes",
+    "test_daily_limit_boundary",
+    "test_gemini_failures",
+    "test_hosted_cookie_headers",
+    "test_india_day_and_zone_validation",
+    "test_outage_and_recovery",
+    "test_profile_persistence_and_scope",
+    "test_registration_duplicate_expiry_and_hashing",
+    "test_submission_day_filter"
+  ],
+  "postgres": [
+    "test_invite_and_hosted_ai_budget",
+    "test_isolation_and_conflicting_edits",
+    "test_recovery_revokes_all_devices_and_rotates",
+    "test_short_term_throttling",
+    "test_validation_headers_and_links",
+    "test_arxiv_error_and_retry",
+    "test_arxiv_parser",
+    "test_no_key",
+    "test_sdk_contract",
+    "test_validation",
+    "test_auth_and_input_validation",
+    "test_budget_does_not_charge_invalid_body",
+    "test_cached_calls_do_not_queue",
+    "test_copy_repeat_preserves_notes",
+    "test_daily_limit_boundary",
+    "test_gemini_failures",
+    "test_hosted_cookie_headers",
+    "test_india_day_and_zone_validation",
+    "test_outage_and_recovery",
+    "test_profile_persistence_and_scope",
+    "test_registration_duplicate_expiry_and_hashing",
+    "test_submission_day_filter"
+  ],
+  "frontend": [
+    "\u2714 round trip search, sort and filter (1.470636ms)",
+    "\u2714 ignore invalid page, filter and view (0.139217ms)",
+    "\u2714 saved view excludes stray search terms (0.088071ms)",
+    "\u2714 preserve dollar amounts and higher powers (0.236172ms)",
+    "\u2714 simple mathematical notation (0.141051ms)",
+    "\u2714 retain unsupported formulas (0.069814ms)",
+    "\u2714 distinguish empty and malformed feeds (0.171046ms)",
+    "\u2714 reject incomplete tutor responses (0.085838ms)",
+    "\u2714 India midnight at New Year is the previous evening UTC (12.070317ms)",
+    "\u2714 Quota reset labels show the same instant (0.925652ms)",
+    "\u2714 Handle date-only bookmarks, exact paper dates and older links (0.852823ms)"
+  ],
+  "npm": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "python_direct_dependencies": [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "httpx",
+    "defusedxml",
+    "google-genai",
+    "python-dotenv",
+    "sqlalchemy",
+    "psycopg",
+    "argon2-cffi"
+  ],
+  "launcher": [
+    "PASS frontend fingerprint and drift",
+    "PASS ready, packaged html, JS, CSS 0",
+    "PASS occupied port",
+    "PASS absent-key diagnostic",
+    "PASS ready, packaged html, JS, CSS 1",
+    "PASS dashboard opened after restart",
+    "PASS live dashboard populated 10"
+  ],
+  "baseline": [
+    "category URL unchanged True",
+    "save requests 2",
+    "draft preserved False",
+    "empty response handled 1 0"
+  ],
+  "build": [
+    "dist/assets/index-F1z9Bj18.css                                       31.23 kB \u2502 gzip:  8.03 kB",
+    "dist/assets/index-CX1RIiqa.js                                       274.52 kB \u2502 gzip: 88.24 kB",
+    "\u2713 built in 1.49s"
+  ],
+  "postgres_account_count": [
+    12,
+    12
+  ],
+  "sqlite_backup": "PASS",
+  "migration": "PASS"
+}

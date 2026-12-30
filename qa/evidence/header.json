@@ -1,0 +1,16 @@
+[
+  "Single search accepts focus and empty requests give feedback",
+  "Live Indian submission dates and paper titles match",
+  "UTC day selection, reload and switch back to IST",
+  "Date filter combines with a keyword, persists and clears both ways",
+  "Account registration and first saved paper",
+  "Profile displays one username and the true reset instant in both zones",
+  "Profile validation, cancel, discard prompt, connection failure, retry and second tab",
+  "Clickable SS initials, real saved count, Saved Research shortcut and refreshed profile",
+  "Display name and initials retained on sign-in",
+  "Account, edit, calendar and search at 1920 by 960",
+  "Account, edit, calendar and search at 390 by 844",
+  "Account, edit, calendar and search at 320 by 568",
+  "Account, edit, calendar and search at 844 by 390",
+  "Changed initials again with Enter and confirmed sign out without unexpected HTTP or page errors"
+]
